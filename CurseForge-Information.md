@@ -1,0 +1,1 @@
+[Abandoned Projects](https://authors.curseforge.com/knowledge-base/world-of-warcraft/1787-abandoned-and-inactive-projects)
